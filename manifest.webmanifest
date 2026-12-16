@@ -1,0 +1,19 @@
+{
+  "name": "Kisan Sahayata",
+  "short_name": "Kisan Sahayata",
+  "description": "Farmer assistance and government scheme guidance",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f8f1",
+  "theme_color": "#14532d",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
